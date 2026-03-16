@@ -1,0 +1,431 @@
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+#m {
+    background-color: #ffffff;
+    width: 100%;
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    margin-right:20% ;
+
+    
+}
+
+#logo2{
+    width: 5% ;
+    margin-left: 2%;
+}
+
+#xodo {
+    margin-left:-95%;
+}
+
+#logo{
+    width: 100%;
+    margin-left: 20%;
+}
+
+#inicio1{
+    margin-top: 10%;
+}
+
+#ul{
+    display: flex;
+    flex-direction: row;
+    margin-left: -1700px;
+    margin-top: 20px;
+    
+}
+
+.li{
+    
+    list-style: none;
+    margin-right: 9%;
+    font-family: itim;
+    
+}
+
+.link {
+    text-decoration: none;
+    font-size: 2.5vh;
+}
+
+.meu-botao {
+    background-color: #ffffff; /* cor de fundo */
+    border-color: #000000;
+    color: rgb(0, 0, 0); /* cor do texto */
+    padding: 15px 20px; /* espaçamento interno */
+    text-align: center; /* alinhamento do texto */
+    text-decoration: none; /* remove sublinhado */
+    display: inline-block; /* torna o botão em linha */
+    font-size: 16px; /* tamanho do texto */
+    margin: 4px 2px; /* margem externa */
+    cursor: pointer; /* cursor */
+    border-radius: 20px; /* borda arredondada */
+    font-family: itim;
+    
+    
+}
+
+.meu-botao:hover {
+    background-color: #ffffff; /* cor de fundo ao passar o mouse */
+}
+
+.meu-botao:active {
+    background-color: #ffffff; /* cor de fundo ao clicar */
+}
+
+#bot{
+    text-decoration: none;
+    margin-left:5%;
+    margin-top: -15px;
+}
+
+#body{
+    background-color: #FFE2D1;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30%;
+
+
+}
+
+
+
+.caixa-branca {
+    width: 65%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 50%;
+    display: block; 
+    justify-content: center;
+    margin-left: 16%;
+    position: relative;
+    margin-top: -2%;
+    
+}
+
+#hh{
+    margin-left: 120px;
+    margin-top: 10px;
+    display: block;
+}
+
+#img{
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
+
+}
+
+
+#caixa{
+    width: 200%;
+    margin-top: 3%;
+    margin-left: 5%;
+}
+
+#footer{
+    background-color: #ffffff;
+    width: 100%;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: row;
+    bottom: 0;
+    font-size: 2vh;
+    margin-top: 10%;
+    position: fixed;
+}
+
+
+#txt{
+    margin-top: 10%;
+    font-size: 17vh;
+    font-family: cherry;
+    z-index: 1000;
+    color: #FF9E00;
+    text-shadow: black 0.1em 0.1em 0.2em
+
+}
+
+.n{
+    text-align: center;
+    font-size: 3vh;
+    font-family: itim;
+}
+
+#cn{
+    width: 50%;
+    margin-left: 40%;
+}
+
+#cac{
+    width: 39%;
+    z-index: 999;
+    left: 0;
+    position: absolute;
+    rotate: -10deg;
+
+}
+@font-face {
+    font-family:itim;
+    src: url(../fonts/Itim-Regular.ttf);
+
+    font-family: cherry;
+    src: url(../fonts/CherryBombOne-Regular.ttf);
+}
+
+#cac2{
+    width: 39%;
+    z-index: 999;
+    position: absolute;
+    right: 0;
+    rotate: 10deg;
+}
+
+#casa {
+    width: 65%;
+    background-color: #FF9E00;
+    border-radius: 16px;
+    padding: 16% 8% 9% 12%;
+    align-items: center;
+    font-size: 50%;
+    display: block; 
+    justify-content: center;
+    margin-left: 8%;
+    position: relative;
+    margin-top: -25%;
+    padding-top: 15%;
+}
+
+
+
+#casa2 {
+    width: 65%;
+    background-color: #7B2CBF;
+    border-radius: 16px;
+    padding: 16% 8% 1% 8%;
+    align-items: center;
+    font-size: 50%;
+    display: block; 
+    justify-content: center;
+    margin-left: 10%;
+    position: absolute;
+    margin-top: -25%;
+    display: block;
+}
+
+#casa2 #texto5 {
+    padding-top: 10%;
+}
+
+#texto3{
+    font-family: itim;
+    margin-top: -23%;
+    font-size: 3vh;
+    color: #ffffff;
+    margin-right: 50%;
+    margin-left: -10%;
+    display: flex;
+    flex-direction: row;
+
+}
+
+#texto4{
+    font-family: itim;
+    color: #ffffff;
+    margin-left: 52%;
+    font-size: 3vh;
+    margin-top: -23%;
+    text-align: center;
+}
+
+.meu-botao2 {
+    font-family: itim;
+    background-color: #FFD48F; /* cor de fundo */
+    border-color: #000000;
+    color: #FF5E5E; /* cor do texto */
+    padding: 2%; /* espaçamento interno */
+    text-align: center; /* alinhamento do texto */
+    text-decoration: none; /* remove sublinhado */
+    display: inline-block; /* torna o botão em linha */
+    font-size: 16px; /* tamanho do texto */
+    margin: 4px 2px; /* margem externa */
+    cursor: pointer; /* cursor */
+    border-radius: 50px; /* borda arredondada */
+    margin-left: 62%;
+    width: 30%;
+    margin-top: 5%;
+    font-size: 3vh;
+    
+    
+}
+
+#texto5{
+    font-family: itim;
+    color: #ffffff;
+    margin-left: 52%;
+    font-size: 3vh;
+    text-align: center;
+    margin-top: -2%;
+}
+
+#xx{
+    font-family: cherry;
+    color: #C583FF;
+    margin-left: 52%;
+    font-size: 3vh;
+    text-align: center;
+
+}
+
+#quem{
+    font-family: cherry;
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 10%;
+    font-size: 3vh;
+}
+
+#quem1{
+    font-family: cherry;
+    position: absolute;
+    margin-top: -13%;
+    margin-left: 60%;
+    font-size: 3vh;
+}
+
+#box1 {
+    width: 20%;
+    background-color: #FF9E00;
+    border-radius: 40px 40px 40px 0px;
+    padding: 8% 5% 8% 5%;
+    align-items: center;
+    font-size: 50%;
+    display: block; 
+    justify-content: center;
+    position: relative;
+    margin-top: 9%;
+    margin-left: 9%;
+}
+
+
+#box2 {
+    width: 20%;
+    background-color: #7B2CBF;
+    border-radius: 40px 40px 40px 0px;
+    padding: 8% 5% 3% 5%;
+    align-items: center;
+    font-size: 50%;
+    justify-content: center;
+    position: absolute;
+    margin-top: 8%;
+    margin-left: 10%;
+
+
+}
+
+#gatopreto{
+    position: absolute;
+    width: 19%;
+    margin-top: 30%;
+    margin-left: 3%;
+}
+
+#pata1{
+    position: absolute;
+    width: 17%;
+    margin-top: 25%;
+    rotate: 16deg;
+    margin-left: 15%;
+}
+
+
+#box3 {
+    width: 20%;
+    background-color: #FF9E00;
+    border-radius: 40px 0px 40px 40px;
+    padding: 8% 5% 9% 5%;
+    align-items: center;
+    font-size: 50%;
+    justify-content: center;
+    position: relative;
+    margin-top: -10%;
+    margin-left: 60%;
+
+}
+
+
+#box4 {
+    width: 20%;
+    background-color: #7B2CBF;
+    border-radius: 40px 0px 40px 40px;
+    padding: 8% 5% 6% 5%;
+    align-items: center;
+    font-size: 50%;
+    justify-content: center;
+    position: absolute;
+    margin-left: 59%;
+    margin-top: -16%;
+
+
+}
+
+
+
+.filho{
+    flex-direction: row;
+}
+
+
+#pata2{
+    width: 17%;
+    position: absolute;
+    margin-top: -29%;
+    margin-left: 65%;
+    rotate: 16deg;
+
+}
+
+/* https://youtu.be/MTjGcjCQ6Zc?si=8yWCT9AiObXMTcPt */
+
+#dogpreto{
+    position: absolute;
+    margin-left: 75%;
+    width: 17%;
+    top:122.5%;
+    z-index: 2;
+    
+}
+
+
+
+#papi{
+    width: 100%;
+    display: flex;
+}
+
+#mi{
+    color: #ffffff;
+    font-size: 2.6vh;
+    margin-top: -35%;
+    margin-left: -15%;
+}
+
+#mi2{
+    color: #ffffff;
+    font-size: 2.6vh;
+    margin-top: -30%;
+    margin-left: -15%;
+}

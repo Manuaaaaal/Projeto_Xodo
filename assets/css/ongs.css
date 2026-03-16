@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+#m {
+    background-color: #ffffff;
+    width: 100%;
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+
+    
+}
+
+#logo2{
+    width: 5% ;
+    margin-left: 2%;
+}
+
+#xodo {
+    margin-left:-95%;
+}
+
+#logo{
+    width: 100%;
+}
+
+#inicio1{
+    margin-top: 10%;
+}
+
+#ul{
+    display: flex;
+    flex-direction: row;
+    margin-left: -1700px;
+    margin-top: 20px;
+    
+}
+
+.li{
+    
+    list-style: none;
+    margin-right: 9%;
+    font-family: itim;
+    
+}
+
+.link {
+    text-decoration: none;
+    font-size: 2.5vh;
+}
+
+.meu-botao {
+    background-color: #ffffff; /* cor de fundo */
+    border-color: #000000;
+    color: rgb(0, 0, 0); /* cor do texto */
+    padding: 15px 20px; /* espaçamento interno */
+    text-align: center; /* alinhamento do texto */
+    text-decoration: none; /* remove sublinhado */
+    display: inline-block; /* torna o botão em linha */
+    font-size: 16px; /* tamanho do texto */
+    margin: 4px 2px; /* margem externa */
+    cursor: pointer; /* cursor */
+    border-radius: 20px; /* borda arredondada */
+    font-family: itim;
+    
+    
+}
+
+.meu-botao:hover {
+    background-color: #ffffff; /* cor de fundo ao passar o mouse */
+}
+
+.meu-botao:active {
+    background-color: #ffffff; /* cor de fundo ao clicar */
+}
+
+#bot{
+    text-decoration: none;
+    margin-left:5%;
+    margin-top: -15px;
+}
